@@ -9,7 +9,7 @@
 | E06 | 老街外景·朝东 | V01 | 03_scenes/E06_oldstreet/E06_main_east.jpg | 待确认 |
 | E02 | 钟表铺·反打朝南（看对面面馆） | V01 | 03_scenes/E02_clockshop/E02_reverse_south.jpg | 待确认 |
 | E03 | 面馆·主视角朝东（厨房） | V01 | 03_scenes/E03_noodleshop/E03_main_east.jpg | 待确认 |
-| E03 | 面馆·朝北（靠窗那张桌加对面钟表铺） | V01 | 03_scenes/E03_noodleshop/E03_north_window.jpg | 待确认 |
+| E03 | 面馆·朝北（靠窗那张桌加对面钟表铺） | V02 | 03_scenes/E03_noodleshop/E03_north_window.jpg | 已换 V02（2026-12-07）：V01 视轴斜、带出街上斜的消失线，两家店看着不成平行；V02 改成正对、一点透视、街面与对面门脸全水平。V01 存档 `E03_north_window_v1_斜视_bak.jpg` |
 | E03 | 面馆·反打朝西（摆钟墙） | V01 | 03_scenes/E03_noodleshop/E03_reverse_west.jpg | 待确认 |
 | E01 | 公寓·主视角朝北（大窗） | V01 | 03_scenes/E01_apartment/E01_main_north.jpg | 待确认 |
 | E01 | 公寓·反打朝南（门和厨房） | V02（已修画桌位置） | 03_scenes/E01_apartment/E01_reverse_south.jpg | 待确认 |
