@@ -9,7 +9,7 @@
 | E06 | 老街外景·朝东 | V01 | 03_scenes/E06_oldstreet/E06_main_east.jpg | 待确认 |
 | E02 | 钟表铺·反打朝南（看对面面馆） | V01 | 03_scenes/E02_clockshop/E02_reverse_south.jpg | 待确认 |
 | E03 | 面馆·主视角朝东（厨房） | V01 | 03_scenes/E03_noodleshop/E03_main_east.jpg | 待确认 |
-| E03 | 面馆·朝北（靠窗那张桌加对面钟表铺） | V07 | 03_scenes/E03_noodleshop/E03_north_window.jpg | 2026-12-07 七版迭代。**V07：招牌钟终于挂对位置——钟表铺门脸左侧砖柱、横臂沿街伸出、钟悬在铺面上方**；室内窗框竖直、窗台水平、桌向长轴垂直于窗；对面为钟表铺两开间暖光内景+二层百叶窗砖楼。已知瑕疵：钟面朝北正对镜头（几何上应只见侧影）、横臂压在瓦檐线、左侧室内墙一段墙皮发灰。V01–V06 存 `_v1_斜视_bak`…`_v6_bak` |
+| E03 | 面馆·朝北（靠窗那张桌加对面钟表铺） | V08 | 03_scenes/E03_noodleshop/E03_north_window.jpg | 2026-12-07 定稿（无钟版）。**画面里不放招牌钟**：几何上从面馆朝北看只能看到钟体侧影，而生图模型无法稳定画出「侧影」，八次尝试全部失败（贴墙平托、挂本店窗框、悬街心、压瓦檐、白碗形、整幅变比例…）。招牌钟属于 E06/02A 的资产，不在 E03 这张图里出现。钟可见版另存 `E03_north_window_钟可见版.jpg` 仅供预览。历史各版存 `_v1_斜视_bak`…`_v7_钟压窗框_bak` |
 | E03 | 面馆·反打朝西（摆钟墙） | V01 | 03_scenes/E03_noodleshop/E03_reverse_west.jpg | 待确认 |
 | E01 | 公寓·主视角朝北（大窗） | V01 | 03_scenes/E01_apartment/E01_main_north.jpg | 待确认 |
 | E01 | 公寓·反打朝南（门和厨房） | V02（已修画桌位置） | 03_scenes/E01_apartment/E01_reverse_south.jpg | 待确认 |
