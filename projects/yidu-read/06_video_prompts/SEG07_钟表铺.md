@@ -22,7 +22,7 @@
 | Picture 2 | `02_characters/C02_guyan/C02_V01_sheet.jpg` |
 | Picture 3 | `03_scenes/E02_clockshop/E02_reverse_south.jpg`（钟表铺内侧、工作台、台灯、面馆门左窗右） |
 | Picture 4 | `04_props/P02_guyan_phone_sheet.jpg`（顾言的手机） |
-| Picture 5 | `03_scenes/E03_noodleshop/E03_north_window.jpg`（靠窗桌） |
+| Picture 5 | `03_scenes/E03_noodleshop/E03_north_window.jpg`（定稿无钟版：面馆窗内朝北看到的靠窗桌、大窗、钟表铺单间敞开铺面＋暖光钟墙＋木柜台＋平砖女儿墙） |
 | Picture 6 | `03_scenes/E02_clockshop/E02_main_north.jpg`（镜头 2 反打：从老街一侧看钟表铺门口，用来锁窗框和门口朝向） |
 | Audio 1 | 苏念的声音（从 SEG03 截，2–4 秒，只有她一个人的声音；没有就删掉提示词里所有带 `<Audio 1>` 的句子） |
 
