@@ -1,6 +1,6 @@
 # SEG09 擦肩（20 秒 / 2 镜 / 00:11.000 硬切）
 
-> **待用户验收：** Picture 1 采用门口相向接近的候选首帧；两人尚未碰撞，肩膀轻碰由视频动作完成。顾言从面馆门出、苏念向门进，不能画成顾言从江边走来。02A 是清晨场景参考，SEG09 是傍晚。Picture 4 和两镜光线连续性仍需复核。
+> **待用户验收：** Picture 1 采用门口相向接近的候选首帧；两人尚未碰撞，肩膀轻碰由视频动作完成。顾言从面馆门出、苏念向门进，不能画成顾言从江边走来。02A 是清晨场景参考，SEG09 是傍晚。Picture 4 采用 09B 暮色修订候选；两镜的建筑空间衔接仍需用户验收。
 
 > **连续性待确认方案：** 镜头 1 明确顾言从面馆出来、擦肩后走两步停住，听到声音转身并走回门旁；切到镜头 2 可压缩苏念进门、坐下的时间。顾言手搭门把但始终不推门。原剧本写她已坐着吃面、老陈端面过去；若改成她坐下等面、老陈随后端面，属于对原剧本的调整，需用户确认。当前 09B 等面候选亦未通过傍晚光线检查，未替换上传槽位。
 
@@ -15,7 +15,7 @@
 | Picture 1 | `05_storyboard/frames/09A_分步门口候选.jpg`（首帧候选：即将擦肩，镜头 1） |
 | Picture 2 | `02_characters/C02_guyan/C02_V01_sheet.jpg`（顾言） |
 | Picture 3 | `02_characters/C01_suniang/C01_V02_sheet_clean.jpg`（苏念·定稿形象） |
-| Picture 4 | `05_storyboard/frames/09B.jpg`（镜头 2 的画面；窗里可看见厨房出餐台和老陈） |
+| Picture 4 | `05_storyboard/frames/09B_暮色连续性候选.jpg`（镜头 2 候选；窗里可看见出餐台和老陈） |
 | Picture 5 | `02_characters/C03_laochen/C03_V01_sheet.jpg`（老陈） |
 | Audio 1 | `02_characters/C02_guyan/C02_voice_ref.wav`（约 6 秒）＝ S1 顾言 |
 | Audio 2 | 老陈的声音（**用户自备**；占位文件 `02_characters/C03_laochen/C03_voice_ref.wav`）＝ S2 老陈 |
