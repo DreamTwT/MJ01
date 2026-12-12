@@ -1,0 +1,3 @@
+来源：Clickey 项目，https://github.com/piyush0/Clickey
+使用 src/sounds/key_press_click.wav 与 key_press_delete.wav，按时间排列重复原始音频，未另行合成音色。两段连续音效与15秒示意仅用于对齐参考。原项目标注 MIT，但项目未说明音频独立来源或权利；无法确认是否为苹果原文件或已获再许可。正式发布前请自行确认相关素材权利。
+15秒示意：3秒输入，9秒删除。无放手机声、无钟声、无音乐；以实际视频手势为准调整。
